@@ -1,0 +1,10 @@
+phase,condition,mode,n,limit,median_safe,mean_safe,safe_30,combined_30,safe_100,combined_100,safe_160,combined_160,safe_300,combined_300,safe_1200,combined_1200,safe_teammate,shots,certified_shots,safe_active_goal,dual_press_steps,lead_press_switches,cover_steps,braking_steps,retreat_steps,exit_searches,gate_checks,gate_certified_passes,gate_credible_unknown,first_loss_n,safe_goal_n,opp_goal_step_n,reset_step_n
+short,tie,B,6,160,160.0,125.33,5,5,4,4,4,4,,,,,223,0,0,0,37,38,681,19,470,0,0,0,0,2,0,2,0
+short,tie,T,6,160,160.0,158,6,6,6,6,5,5,,,,,296,0,0,0,14,40,879,20,569,0,0,0,0,1,0,0,0
+short,tie,K,6,160,160.0,158,6,6,6,6,5,5,,,,,296,0,0,0,14,40,879,20,569,0,306,129,177,1,0,0,0
+short,lead,B,6,160,160.0,137,5,5,5,5,4,4,,,,,237,0,0,0,29,51,736,20,495,0,0,0,0,2,0,1,0
+short,lead,T,6,160,160.0,145.83,6,6,5,5,5,5,,,,,265,0,0,0,21,45,791,20,529,0,0,0,0,1,0,1,0
+short,lead,K,6,160,160.0,145.83,6,6,5,5,5,5,,,,,265,0,0,0,21,45,791,20,529,4,274,106,164,1,0,1,0
+short,trail,B,6,160,160.0,160,6,6,6,6,6,6,,,,,296,0,0,0,42,72,878,21,543,0,0,0,0,0,0,0,0
+short,trail,T,6,160,160.0,160,6,6,6,6,6,6,,,,,297,0,0,0,31,58,883,25,538,0,0,0,0,0,0,0,0
+short,trail,K,6,160,160.0,160,6,6,6,6,6,6,,,,,297,0,0,0,31,58,883,25,538,2,303,104,197,0,0,0,0

@@ -1,0 +1,44 @@
+{
+  "git_head": "3387a3caab7902234bc852d69f6400dfe276775c",
+  "frozen": {
+    "../r7-p0/relay.hpp": "b139d3d89114064b646bc52816f189b60bb227c74dac8e5226d9dc6e4d8dcaa2",
+    "../r7-p0/experiment.cpp": "e912d1ffcd940cfbe84baa09626fe06377a82c7be7e201d71eb5942806d3e2c8",
+    "../../workspace/soccer.hpp": "06350f319523a9fcfbbfbe5aab47f9d03f66c1228feeeb374edb2a873ebf76b1",
+    "../../bots/gpt-6.2-astra/player.cpp": "5f9a980291aea46ab31c6ee48f5f811944b01bb6622eb53afde1ed977b786664"
+  },
+  "p1_sha256": {
+    "experiment.cpp": "732906e24091bf3fabdf24368e2f4d900b711aea2cb5ef7d808c3d6531c8a8a2",
+    "prepare.py": "6eda91cabdc876164de9980a2bb185d02a3b25657473a74d2e79aa04129e1745",
+    "run.py": "a3d5bfb9c7bae5650e2cc32b37c14e18f25554317dae4e6fc9460f32c16c0e55",
+    "build/relay_p1.hpp": "31728526601dcd444e63e1409a8ad94aa6f2f4e2f28ab6d4d01c5e3fac9eded5",
+    "build/support.hpp": "4e4a213fd74b8b5cccad063fde2d877c969f16f90c1ae116bc5c3ddcd1573712"
+  },
+  "compiler": "g++ (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0",
+  "jobs": 6,
+  "credible_unknown_margin": 65,
+  "threat_weight": 470,
+  "short_match_remaining": 160,
+  "official_match_steps": 1200,
+  "representatives": [
+    -1,
+    9,
+    11,
+    14,
+    20,
+    27
+  ],
+  "score_order": {
+    "tie": [
+      0,
+      0
+    ],
+    "lead": [
+      1,
+      0
+    ],
+    "trail": [
+      0,
+      1
+    ]
+  }
+}
