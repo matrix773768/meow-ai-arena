@@ -1,0 +1,6 @@
+/r7
+/astra_protocol
+/*.exe
+/*.tmp
+*.partial
+__pycache__/

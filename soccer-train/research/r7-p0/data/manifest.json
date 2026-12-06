@@ -1,0 +1,20 @@
+{
+  "engine_and_astra_sha256": {
+    "..\\..\\workspace\\soccer.hpp": "06350f319523a9fcfbbfbe5aab47f9d03f66c1228feeeb374edb2a873ebf76b1",
+    "..\\..\\bots\\gpt-6.2-astra\\player.cpp": "5f9a980291aea46ab31c6ee48f5f811944b01bb6622eb53afde1ed977b786664"
+  },
+  "experiment_sha256": {
+    "experiment.cpp": "e912d1ffcd940cfbe84baa09626fe06377a82c7be7e201d71eb5942806d3e2c8",
+    "relay.hpp": "b139d3d89114064b646bc52816f189b60bb227c74dac8e5226d9dc6e4d8dcaa2",
+    "run.py": "66130cee8b03746164c77f3c3198dccc82591c66d1796e058cc0f007b4e9207f"
+  },
+  "git_head": "ca1158c812a69a0cc3e4c8dc2a53366a5fdf30ad",
+  "compiler": "g++ (x86_64-posix-sjlj-rev0, Built by MinGW-W64 project) 8.1.0",
+  "jobs": 6,
+  "limits": {
+    "official_match_steps": 1200,
+    "primary_trial_steps": 300,
+    "supplementary_match_steps_remaining": 160,
+    "step_ms_limit": null
+  }
+}

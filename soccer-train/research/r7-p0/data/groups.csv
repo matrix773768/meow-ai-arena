@@ -1,0 +1,4 @@
+group,n,median_safe,max_safe,safe_30,safe_100,safe_300,combined_30,combined_100,combined_300,pure_safe,safe_teammate,direct,direct_ok,bank,bank_ok,self_pass,self_ok,shots,shot_goals,certified,unknown,refuted,certified_refuted,dual_press_steps,cover_steps,lead_press_switches,first_ready_n,first_kick_n,first_touch_n,first_cross_bump_n,first_loss_n,own_goal_step_n,opp_goal_step_n,reset_step_n,safe_goal_n,first_both_press_n,first_cover_n
+D,37,194,300,30,20,16,30,20,16,6331,1959,2051,2004,0,0,0,0,0,0,777,1274,22,0,366,5856,529,20,20,17,25,21,0,20,0,0,35,36
+B,37,300,300,35,29,26,35,29,26,8771,2710,2410,2378,391,386,30,23,0,0,939,1892,13,0,352,8327,562,10,10,7,15,11,0,10,0,0,35,37
+G,37,15,23,0,0,0,36,36,36,492,7,5,5,2,2,0,0,38,36,11,34,1,0,42,302,22,1,1,1,17,1,36,1,0,36,16,26
